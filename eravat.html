@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eravat 2.0 — Offline-First Elephant Coexistence Platform | Sentoril</title>
   <meta name="description" content="Eravat 2.0 is Sentoril's offline-first elephant sighting, conflict reporting, and community early-warning platform, mapped to Forest Department hierarchy. Currently in UAT / pilot hardening." />
-  <meta name="theme-color" content="#071910" />
+  <meta name="theme-color" content="#E7F0E9" />
   <link rel="canonical" href="https://sentoril.com/eravat.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sentoril" />
@@ -21,227 +21,235 @@
   <meta name="twitter:title" content="Eravat 2.0 — Offline-First Elephant Coexistence Platform | Sentoril" />
   <meta name="twitter:description" content="Eravat 2.0 is Sentoril's offline-first elephant sighting, conflict reporting, and community early-warning platform, mapped to Forest Department hierarchy. Currently in UAT / pilot hardening." />
   <meta name="twitter:image" content="https://sentoril.com/og-image.png" />
-  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="icon" type="image/png" href="logo.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,450;0,9..144,550;1,9..144,450&family=Outfit:wght@400;500;560;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <style>
-    .step-card {
-      background: #FFFFFF;
-      border: 1px solid var(--cream-border);
-      border-top: 3px solid var(--emerald-mid);
-      border-radius: 14px;
-      padding: 18px;
-    }
-    .step-num {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--emerald-mid);
-      margin-bottom: 6px;
-    }
-    .step-card h4 {
-      font-size: 15px;
-      font-weight: 700;
-      margin-bottom: 6px;
-      color: var(--text-dark);
-    }
-    .step-card p {
-      font-size: 13px;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-    .role-group-title {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--emerald-mid);
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-    .clean-list {
-      list-style: none;
-      font-size: 13.5px;
-      color: var(--text-muted);
-    }
-    .clean-list li {
-      padding: 5px 0;
-      border-bottom: 1px solid #EEF3EF;
-    }
-    .clean-list li:last-child { border-bottom: none; }
-    .clean-list strong { color: var(--text-dark); }
-  </style>
 </head>
 <body>
-
-  <header>
+  <header class="site-header">
     <div class="container nav-bar">
       <a href="index.html" class="brand">
-        <img src="logo.svg" alt="Sentoril" class="brand-logo" />
+        <img src="logo.png" alt="" class="brand-logo" width="40" height="40" />
         <span class="brand-name">Sentoril</span>
       </a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="eravat.html" class="active">Eravat 2.0</a></li>
-        <li><a href="research.html">Field Lab</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-      <a href="mailto:ajinkya@sentoril.com?subject=Eravat%202.0%20Pilot" class="nav-cta">Request Pilot Walkthrough →</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown is-current">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Projects</button>
+            <ul class="nav-drop-menu">
+              <li><a href="eravat.html" class="active">Eravat 2.0</a></li>
+              <li><a href="turtle.html">Turtle ID</a></li>
+              <li><a href="research.html">Field Lab</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+        <a href="mailto:ajinkya@sentoril.com?subject=Eravat%202.0%20Pilot" class="nav-cta">Request pilot walkthrough</a>
+      </nav>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow">ERAVAT 2.0 · IN UAT / PILOT HARDENING</div>
-        <h1>Offline-first <em>elephant sighting</em> and conflict early warning.</h1>
-        <p class="hero-sub">
-          Built around State Forest Department command hierarchy (<span style="font-family:var(--font-mono);font-size:0.92em;">Division → Range → Beat</span>) to connect zero-network beat patrols with Rapid Response Teams and forest-fringe villages.
-        </p>
-        <div class="btn-row">
-          <a href="mailto:ajinkya@sentoril.com?subject=Eravat%202.0%20Pilot" class="btn-primary">Schedule Division Demo →</a>
-          <a href="index.html" class="btn-secondary">← Back to Home</a>
-        </div>
+  <section class="hero hero-compact">
+    <div class="container hero-inner">
+      <div class="hero-brand">
+        <img src="logo.png" alt="" width="68" height="68" />
+        <span>Eravat 2.0</span>
       </div>
-
-      <!-- Crisp Mobile Beat Alert Mockup -->
-      <div style="background:#071910;border:1px solid rgba(216,243,220,0.25);border-radius:18px;padding:18px;max-width:410px;margin-left:auto;">
-        <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:10.5px;color:var(--mint-soft);padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(216,243,220,0.12);">
-          <span>ERAVAT 2.0 FIELD LOG</span>
-          <span style="color:#FCD34D;">● OFFLINE SYNC READY</span>
-        </div>
-        <div style="background:#123524;border-radius:12px;padding:14px;margin-bottom:10px;font-size:12.5px;">
-          <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
-            <strong style="color:#fff;">Beat 04 · North Range</strong>
-            <span style="font-family:var(--font-mono);font-size:10.5px;color:var(--mint-soft);">EN · हिं · मरा</span>
-          </div>
-          <div style="display:flex;justify-content:space-between;padding:4px 0;color:var(--text-on-dark-muted);">
-            <span>Herd Size &amp; Direction</span>
-            <strong style="color:#fff;">7 Adults, 2 Calves · NE</strong>
-          </div>
-          <div style="display:flex;justify-content:space-between;padding:4px 0;color:var(--text-on-dark-muted);">
-            <span>PostGIS Boundary</span>
-            <strong style="color:#fff;">Auto-Matched + 5 km Buffer</strong>
-          </div>
-          <div style="display:flex;justify-content:space-between;padding:4px 0;color:var(--text-on-dark-muted);">
-            <span>Village Registry</span>
-            <strong style="color:#fff;">3 Hathi Mitra Rosters</strong>
-          </div>
-        </div>
-        <div style="background:rgba(46,125,91,0.28);border:1px solid rgba(82,183,136,0.4);border-radius:9px;padding:9px 12px;display:flex;justify-content:space-between;font-size:12px;color:#EAF7EC;">
-          <span><strong>Alert Card</strong> · WhatsApp</span>
-          <span style="font-family:var(--font-mono);font-size:10.5px;color:#34D399;">1-TAP SHARE →</span>
-        </div>
+      <h1>Offline-first <em>elephant sighting</em> and conflict early warning.</h1>
+      <p class="hero-sub">
+        Built around State Forest Department command hierarchy (Division → Range → Beat) to connect zero-network beat patrols with Rapid Response Teams and forest-fringe villages. Currently in UAT / pilot hardening.
+      </p>
+      <div class="btn-row">
+        <a href="mailto:ajinkya@sentoril.com?subject=Eravat%202.0%20Pilot" class="btn-primary">Schedule division demo</a>
+        <a href="index.html" class="btn-secondary">Back to home</a>
       </div>
     </div>
   </section>
 
-  <!-- Proof Strip -->
-  <div class="proof-strip">
-    <div class="container proof-inner">
-      <span class="proof-label">Built for the Field, Not the Desk</span>
-      <div class="proof-items">
-        <span>Offline-First (Android 7+ &amp; Web)</span>
-        <span class="proof-sep">·</span>
-        <span>9-Role Division → Range → Beat Hierarchy</span>
-        <span class="proof-sep">·</span>
-        <span>English · हिन्दी · मराठी</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- 4-Step Horizontal Architecture Flow -->
   <section class="section">
-    <div class="container">
-      <div class="section-kicker">● HOW ERAVAT 2.0 WORKS</div>
-      <h2 class="section-title">From zero-network beat patrol to divisional response.</h2>
-
-      <div class="grid-4" style="margin-bottom:44px;">
-        <div class="step-card">
-          <div class="step-num">STEP 01</div>
-          <h4>Beat Guard Logs Offline</h4>
-          <p>Guided photo, GPS coordinates, cell-tower fallback, herd count, and crop/property damage cached locally on Android/web.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-num">STEP 02</div>
-          <h4>Auto-Tagged to Beat</h4>
-          <p>Syncs automatically on signal return; PostGIS matches coordinates to exact Beat, Range, and Division polygons.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-num">STEP 03</div>
-          <h4>Chain-of-Command Notified</h4>
-          <p>Alerts Range Officers, RRTs, and DFOs with a 1-tap trilingual WhatsApp alert summary card.</p>
-        </div>
-
-        <div class="step-card" style="border-top-color:var(--amber-accent);">
-          <div class="step-num" style="color:var(--amber-accent);">STEP 04</div>
-          <h4>Command Center &amp; Village Registry</h4>
-          <p>Divisional heatmaps + <em>Hathi Mitra</em> 5 km village registry (automated outbound voice dialing in pilot integration).</p>
-        </div>
+    <div class="container split reveal">
+      <div>
+        <p class="section-label">In the field</p>
+        <h2 class="section-title">Beat capture that survives zero signal.</h2>
+        <p class="section-lead">
+          Guided photo, GPS, herd detail, and damage logs cache locally on Android 7+ and web—then sync when the trail finds a tower again.
+        </p>
       </div>
-
-      <!-- Capabilities Grouped by Role Tier -->
-      <div class="section-kicker">● ROLE-ALIGNED CAPABILITIES</div>
-      <h2 class="section-title">Tailored across 9 Forest Department roles.</h2>
-
-      <div class="grid-3" style="margin-bottom:32px;">
-        <div class="card">
-          <div class="role-group-title">01 · FRONTLINE STAFF</div>
-          <h3 style="font-family:var(--font-serif);font-size:24px;font-weight:400;margin-bottom:10px;">Beat Guards &amp; Volunteers</h3>
-          <ul class="clean-list">
-            <li><strong>Zero-Network Capture:</strong> Works offline on Android 7+ &amp; web; background sync queue.</li>
-            <li><strong>Trilingual Field UX:</strong> Native support for English, हिन्दी, and मराठी.</li>
-            <li><strong>Conflict-Loss Forms:</strong> Structured crop, livestock &amp; property damage photo logs.</li>
-          </ul>
+      <div class="field-mock" aria-hidden="true">
+        <div class="field-mock-top">
+          <span>Eravat 2.0 field log</span>
+          <span class="status">Offline sync ready</span>
         </div>
-
-        <div class="card">
-          <div class="role-group-title">02 · RANGE &amp; RRT OPERATIONS</div>
-          <h3 style="font-family:var(--font-serif);font-size:24px;font-weight:400;margin-bottom:10px;">Range Officers, RRT &amp; Vets</h3>
-          <ul class="clean-list">
-            <li><strong>Alert Cards:</strong> One-tap visual WhatsApp dispatch cards for rapid coordination.</li>
-            <li><strong>Hathi Mitra Registry:</strong> Village-level community contact lists within 5 km buffers.</li>
-            <li><strong>Biologist &amp; Vet Logs:</strong> Individual herd observations &amp; veterinary intervention notes.</li>
-          </ul>
+        <div class="field-mock-body">
+          <div class="title-row">
+            <strong>Beat 04 · North Range</strong>
+            <span class="langs">EN · हिं · मरा</span>
+          </div>
+          <div class="field-row">
+            <span>Herd size &amp; direction</span>
+            <strong>7 adults, 2 calves · NE</strong>
+          </div>
+          <div class="field-row">
+            <span>PostGIS boundary</span>
+            <strong>Auto-matched + 5 km buffer</strong>
+          </div>
+          <div class="field-row">
+            <span>Village registry</span>
+            <strong>3 Hathi Mitra rosters</strong>
+          </div>
         </div>
-
-        <div class="card">
-          <div class="role-group-title">03 · DIVISION LEADERSHIP</div>
-          <h3 style="font-family:var(--font-serif);font-size:24px;font-weight:400;margin-bottom:10px;">DFO, CCF &amp; Admins</h3>
-          <ul class="clean-list">
-            <li><strong>Jurisdiction Heatmaps:</strong> Division → Range → Beat spatial filtering &amp; patrol density.</li>
-            <li><strong>In Pilot Integration:</strong> Automated outbound voice alerts (MSG91 queue) &amp; <em>ED Intelligence</em> risk scoring.</li>
-            <li><strong>Audit &amp; Role Governance:</strong> Granular access across all 9 operational roles.</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Institutional Data-Sovereignty Note -->
-      <div class="sovereignty-callout">
-        <span style="font-size:20px;">🔒</span>
-        <div>
-          <strong>Department-Controlled Access:</strong> Pre-enrolled phone OTP login, strict role-based row security across Division/Range/Beat boundaries, and zero public exposure of sensitive wildlife coordinates.
+        <div class="field-mock-alert">
+          <span><strong>Alert card</strong> · WhatsApp</span>
+          <span>1-TAP SHARE</span>
         </div>
       </div>
     </div>
   </section>
 
-  <footer>
+  <section class="section">
+    <div class="container reveal">
+      <p class="section-label">How Eravat 2.0 works</p>
+      <h2 class="section-title">From zero-network patrol to divisional response.</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div>
+            <h3>Beat Guard logs offline</h3>
+            <p>Guided photo, GPS coordinates, cell-tower fallback, herd count, and crop/property damage cached locally on Android and web.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div>
+            <h3>Auto-tagged to beat</h3>
+            <p>Syncs on signal return; PostGIS matches coordinates to exact Beat, Range, and Division polygons.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div>
+            <h3>Chain of command notified</h3>
+            <p>Alerts Range Officers, RRTs, and DFOs with a one-tap trilingual WhatsApp alert summary card.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div>
+            <h3>Command center &amp; village registry</h3>
+            <p>Divisional heatmaps plus Hathi Mitra 5 km village registry, with automated outbound voice dialing in pilot integration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container reveal">
+      <p class="section-label">Capabilities</p>
+      <h2 class="section-title">What Eravat 2.0 ships for the field.</h2>
+      <div class="capability-grid">
+        <div class="capability">
+          <h3>Offline-first capture</h3>
+          <p>Guided photo, GPS, cell-tower fallback, herd detail, and damage logs cache on Android 7+ and web—then sync when signal returns.</p>
+        </div>
+        <div class="capability">
+          <h3>Hierarchy-aware geotagging</h3>
+          <p>PostGIS matches coordinates to Beat, Range, and Division polygons so reports land in the right command chain.</p>
+        </div>
+        <div class="capability">
+          <h3>Trilingual field UX</h3>
+          <p>English, हिन्दी, and मराठी for Beat Guards, volunteers, and response teams working the same incident.</p>
+        </div>
+        <div class="capability">
+          <h3>One-tap alert cards</h3>
+          <p>Visual WhatsApp summaries for Range Officers, RRTs, and DFOs—built for coordination under pressure.</p>
+        </div>
+        <div class="capability">
+          <h3>Hathi Mitra registry</h3>
+          <p>Village contacts within 5 km buffers for community early warning and rapid outreach.</p>
+        </div>
+        <div class="capability">
+          <h3>Division command views</h3>
+          <p>Jurisdiction heatmaps, role-based access across nine operational roles, and pilot hooks for voice alerts and risk scoring.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container reveal">
+      <p class="section-label">Role-aligned features</p>
+      <h2 class="section-title">Tailored across nine Forest Department roles.</h2>
+      <div class="roles">
+        <div class="role">
+          <p class="section-label">Frontline staff</p>
+          <h3>Beat Guards &amp; volunteers</h3>
+          <ul>
+            <li><strong>Zero-network capture:</strong> Works offline on Android 7+ &amp; web; background sync queue.</li>
+            <li><strong>Trilingual field UX:</strong> English, हिन्दी, and मराठी.</li>
+            <li><strong>Conflict-loss forms:</strong> Structured crop, livestock &amp; property damage photo logs.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <p class="section-label">Range &amp; RRT</p>
+          <h3>Range Officers, RRT &amp; vets</h3>
+          <ul>
+            <li><strong>Alert cards:</strong> One-tap visual WhatsApp dispatch for rapid coordination.</li>
+            <li><strong>Hathi Mitra registry:</strong> Village contacts within 5 km buffers.</li>
+            <li><strong>Biologist &amp; vet logs:</strong> Herd observations &amp; veterinary intervention notes.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <p class="section-label">Division leadership</p>
+          <h3>DFO, CCF &amp; admins</h3>
+          <ul>
+            <li><strong>Jurisdiction heatmaps:</strong> Division → Range → Beat spatial filtering.</li>
+            <li><strong>In pilot:</strong> Outbound voice alerts &amp; ED Intelligence risk scoring.</li>
+            <li><strong>Audit &amp; governance:</strong> Granular access across all nine operational roles.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">
+        <strong>Department-controlled access.</strong> Pre-enrolled phone OTP login, strict role-based row security across Division/Range/Beat boundaries, and zero public exposure of sensitive wildlife coordinates.
+      </p>
+    </div>
+  </section>
+
+  <section class="connect">
+    <div class="container connect-inner">
+      <p class="section-label">Connect</p>
+      <h2 class="section-title">Interested in an Eravat 2.0 pilot?</h2>
+      <p class="connect-lead">
+        Division walkthroughs, UAT feedback, and pilot discussions are welcome. Reach the team—happy to tailor a session for forest leadership, RRTs, or field partners.
+      </p>
+      <div class="btn-row">
+        <a href="mailto:ajinkya@sentoril.com?subject=Eravat%202.0%20Pilot" class="btn-primary">Schedule a walkthrough</a>
+        <a href="mailto:ajinkya@sentoril.com?subject=Sentoril%20conservation%20work" class="btn-secondary">Broader conservation inquiry</a>
+      </div>
+      <a class="connect-email" href="mailto:ajinkya@sentoril.com">ajinkya@sentoril.com</a>
+      <p class="connect-note">Based in Madhya Pradesh &amp; Hyderabad · typically replies within a few days.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-left">
-        <img src="logo.svg" alt="Sentoril" style="width:20px;height:20px;" />
-        <span>Sentoril · by Ajinkya Patil</span>
-      </div>
-      <div class="footer-right">
-        Udyam-Registered MSME · Madhya Pradesh, India
-      </div>
+      <a href="index.html" class="footer-brand">
+        <img src="logo.png" alt="" width="22" height="22" />
+        <span>Sentoril</span>
+      </a>
+      <a class="footer-contact" href="mailto:ajinkya@sentoril.com">ajinkya@sentoril.com</a>
+      <p class="footer-meta">Udyam-Registered MSME · Madhya Pradesh, India</p>
     </div>
   </footer>
 
+  <script src="site.js" defer></script>
 </body>
 </html>

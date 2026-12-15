@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Field Lab — Exploratory Conservation R&amp;D | Sentoril</title>
-  <meta name="description" content="Sentoril Field Lab explores human-in-the-loop computer vision for wildlife protection and corridor coexistence intelligence, alongside the Eravat 2.0 flagship." />
-  <meta name="theme-color" content="#071910" />
+  <meta name="description" content="Sentoril Field Lab explores corridor coexistence intelligence and applied conservation R&amp;D alongside Eravat 2.0 and Turtle ID." />
+  <meta name="theme-color" content="#E7F0E9" />
   <link rel="canonical" href="https://sentoril.com/research.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sentoril" />
   <meta property="og:locale" content="en_IN" />
   <meta property="og:title" content="Field Lab — Exploratory Conservation R&amp;D | Sentoril" />
-  <meta property="og:description" content="Sentoril Field Lab explores human-in-the-loop computer vision for wildlife protection and corridor coexistence intelligence, alongside the Eravat 2.0 flagship." />
+  <meta property="og:description" content="Sentoril Field Lab explores corridor coexistence intelligence and applied conservation R&amp;D alongside Eravat 2.0 and Turtle ID." />
   <meta property="og:url" content="https://sentoril.com/research.html" />
   <meta property="og:image" content="https://sentoril.com/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -19,82 +19,138 @@
   <meta property="og:image:alt" content="Sentoril — field-first conservation technology" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Field Lab — Exploratory Conservation R&amp;D | Sentoril" />
-  <meta name="twitter:description" content="Sentoril Field Lab explores human-in-the-loop computer vision for wildlife protection and corridor coexistence intelligence, alongside the Eravat 2.0 flagship." />
+  <meta name="twitter:description" content="Sentoril Field Lab explores corridor coexistence intelligence and applied conservation R&amp;D alongside Eravat 2.0 and Turtle ID." />
   <meta name="twitter:image" content="https://sentoril.com/og-image.png" />
-  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="icon" type="image/png" href="logo.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,450;0,9..144,550;1,9..144,450&family=Outfit:wght@400;500;560;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <header>
+  <header class="site-header">
     <div class="container nav-bar">
       <a href="index.html" class="brand">
-        <img src="logo.svg" alt="Sentoril" class="brand-logo" />
+        <img src="logo.png" alt="" class="brand-logo" width="40" height="40" />
         <span class="brand-name">Sentoril</span>
       </a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="eravat.html">Eravat 2.0</a></li>
-        <li><a href="research.html" class="active">Field Lab</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-      <a href="mailto:ajinkya@sentoril.com?subject=Sentoril%20Field%20Lab" class="nav-cta">Collaborate →</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown is-current">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Projects</button>
+            <ul class="nav-drop-menu">
+              <li><a href="eravat.html">Eravat 2.0</a></li>
+              <li><a href="turtle.html">Turtle ID</a></li>
+              <li><a href="research.html" class="active">Field Lab</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+        <a href="mailto:ajinkya@sentoril.com?subject=Sentoril%20Field%20Lab" class="nav-cta">Collaborate</a>
+      </nav>
     </div>
   </header>
 
-  <section class="hero" style="padding:52px 0;">
-    <div class="container">
-      <div class="eyebrow">SENTORIL FIELD LAB · EXPLORATORY R&amp;D</div>
-      <h1 style="max-width:740px;">Applied research in <em>species verification</em> and corridor coexistence.</h1>
-      <p class="hero-sub" style="max-width:620px;margin-bottom:0;">
-        Alongside Eravat 2.0, Sentoril is developing human-in-the-loop computer vision and habitat corridor synthesis tools in collaboration with field biologists and conservation practitioners.
+  <section class="hero hero-compact">
+    <div class="container hero-inner hero-inner-wide">
+      <div class="hero-brand">
+        <img src="logo.png" alt="" width="68" height="68" />
+        <span>Field Lab</span>
+      </div>
+      <h1>Exploratory R&amp;D beside the <em>flagship products</em>.</h1>
+      <p class="hero-sub">
+        Early research into corridor coexistence and response workflows—paired with active product work on Eravat 2.0 and Turtle ID.
       </p>
+      <div class="btn-row">
+        <a href="eravat.html" class="btn-primary">Eravat 2.0</a>
+        <a href="turtle.html" class="btn-secondary">Turtle ID</a>
+      </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="container">
-      <div class="grid-2">
-        <div class="card" style="border-top:4px solid #0D9488;">
-          <div class="section-kicker" style="color:#0D9488;">R&amp;D TRACK 01 · COMPUTER VISION &amp; MORPHOLOGY</div>
-          <h3 style="font-family:var(--font-serif);font-size:30px;font-weight:400;margin-bottom:10px;">Computer Vision for Wildlife Protection</h3>
-          <p style="font-size:14.5px;color:var(--text-muted);margin-bottom:16px;">
-            Assisted field identification and morphological trait verification for threatened freshwater and terrestrial fauna—designed to help frontline officers and biologists prevent misidentification between protected native species and exotic lookalikes during seizures and surveys.
-          </p>
-          <div style="background:#F3F8F5;border-radius:10px;padding:12px 14px;font-size:13px;color:var(--text-dark);">
-            <strong>Human-in-the-Loop Design:</strong> Pairs domain vision embeddings and out-of-distribution abstention with diagnostic morphological checklists rather than black-box probabilities.
-          </div>
-        </div>
+    <div class="container reveal">
+      <p class="section-label">Active products</p>
+      <h2 class="section-title">Where Field Lab work lands in production.</h2>
+      <div class="project-cards">
+        <a class="project-card" href="eravat.html">
+          <p class="section-label">Flagship</p>
+          <h3>Eravat 2.0</h3>
+          <p>Offline-first elephant sighting, conflict reporting, and community early warning mapped to Forest Department hierarchy.</p>
+          <span class="project-card-link">View capabilities</span>
+        </a>
+        <a class="project-card" href="turtle.html">
+          <p class="section-label">In progress</p>
+          <h3>Turtle ID</h3>
+          <p>Field identification for Indian turtles and tortoises—morphological keys, reference matching, and honest abstention.</p>
+          <span class="project-card-link">View capabilities</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
-        <div class="card" style="border-top:4px solid var(--amber-accent);">
-          <div class="section-kicker" style="color:var(--amber-accent);">R&amp;D TRACK 02 · SPATIAL ECOLOGY &amp; RESPONSE</div>
-          <h3 style="font-family:var(--font-serif);font-size:30px;font-weight:400;margin-bottom:10px;">Corridor &amp; Carnivore Coexistence Intelligence</h3>
-          <p style="font-size:14.5px;color:var(--text-muted);margin-bottom:16px;">
-            Early-stage stakeholder research and system design exploring habitat connectivity, movement synthesis, and buffer-zone rapid-response workflows across central Indian tiger and carnivore landscapes.
-          </p>
-          <div style="background:#FFFBEB;border-radius:10px;padding:12px 14px;font-size:13px;color:var(--text-dark);">
-            <strong>Open Discovery:</strong> Working with field researchers and buffer-zone teams to map communication bottlenecks between beat patrols, veterinary units, and village response rosters.
-          </div>
+  <section class="section">
+    <div class="container reveal">
+      <p class="section-label">R&amp;D track · Spatial ecology &amp; response</p>
+      <h2 class="section-title">Corridor &amp; carnivore coexistence intelligence.</h2>
+      <div class="prose-grid">
+        <p>
+          Early-stage stakeholder research and system design exploring habitat connectivity, movement synthesis, and buffer-zone rapid-response workflows across central Indian tiger and carnivore landscapes.
+        </p>
+        <p>
+          Working with field researchers and buffer-zone teams to map communication bottlenecks between beat patrols, veterinary units, and village response rosters—before locking a product shape.
+        </p>
+      </div>
+      <div class="capability-grid" style="margin-top: 2rem;">
+        <div class="capability">
+          <h3>Connectivity questions</h3>
+          <p>How corridor movement data should inform on-ground response without exposing sensitive coordinates publicly.</p>
+        </div>
+        <div class="capability">
+          <h3>Response workflows</h3>
+          <p>Who needs what signal—beat, range, vet, village roster—when minutes matter in buffer landscapes.</p>
+        </div>
+        <div class="capability">
+          <h3>Open discovery</h3>
+          <p>Interviews and system sketches with practitioners; not a shipped product yet.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <footer>
+  <section class="connect">
+    <div class="container connect-inner">
+      <p class="section-label">Connect</p>
+      <h2 class="section-title">Want to collaborate on Field Lab work?</h2>
+      <p class="connect-lead">
+        Biologists, practitioners, and partners exploring corridor coexistence or species verification—write to the team.
+      </p>
+      <div class="btn-row">
+        <a href="mailto:ajinkya@sentoril.com?subject=Sentoril%20Field%20Lab" class="btn-primary">Propose a collaboration</a>
+        <a href="mailto:ajinkya@sentoril.com?subject=Turtle%20ID" class="btn-secondary">Ask about Turtle ID</a>
+      </div>
+      <a class="connect-email" href="mailto:ajinkya@sentoril.com">ajinkya@sentoril.com</a>
+      <p class="connect-note">Based in Madhya Pradesh &amp; Hyderabad · typically replies within a few days.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-left">
-        <img src="logo.svg" alt="Sentoril" style="width:20px;height:20px;" />
-        <span>Sentoril · by Ajinkya Patil</span>
-      </div>
-      <div class="footer-right">
-        Udyam-Registered MSME · Madhya Pradesh, India
-      </div>
+      <a href="index.html" class="footer-brand">
+        <img src="logo.png" alt="" width="22" height="22" />
+        <span>Sentoril</span>
+      </a>
+      <a class="footer-contact" href="mailto:ajinkya@sentoril.com">ajinkya@sentoril.com</a>
+      <p class="footer-meta">Udyam-Registered MSME · Madhya Pradesh, India</p>
     </div>
   </footer>
 
+  <script src="site.js" defer></script>
 </body>
 </html>
